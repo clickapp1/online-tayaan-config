@@ -86,18 +86,18 @@
   },
   "website_links": [
     "https://mtl-app.com/register?code=66EECEC9A44EB745&t=59274",
-    "https://lottomatik.co/register?code=66EECEC9A44EB745&t=03940",
-    "https://mtl.mobi/register?code=66EECEC9A44EB745&t=69480",
     "https://mtl-pro.com/register?code=66EECEC9A44EB745&t=94938",
+    "https://mtl.mobi/register?code=66EECEC9A44EB745&t=69480",
+    "https://lottomatik.co/register?code=66EECEC9A44EB745&t=03940",
     "https://mtl.onl/register?code=66EECEC9A44EB745&t=38490"
   ],
   "registration_links": {
     "links": [
-      "https://mtl-app.com/register?code=66EECEC9A44EB745&t=92948",
-      "https://lottomatik.co/register?code=66EECEC9A44EB745&t=14949",
-      "https://mtl.mobi/register?code=66EECEC9A44EB745&t=39583",
-      "https://mtl-pro.com/register?code=66EECEC9A44EB745&t=39484",
-      "https://mtl.onl/register?code=66EECEC9A44EB745&t=29474"
+    "https://mtl-app.com/register?code=66EECEC9A44EB745&t=59274",
+    "https://mtl-pro.com/register?code=66EECEC9A44EB745&t=94938",
+    "https://mtl.mobi/register?code=66EECEC9A44EB745&t=69480",
+    "https://lottomatik.co/register?code=66EECEC9A44EB745&t=03940",
+    "https://mtl.onl/register?code=66EECEC9A44EB745&t=38490"
     ]
   },
   "refresh_interval_seconds": 30
